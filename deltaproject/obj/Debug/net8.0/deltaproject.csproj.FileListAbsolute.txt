@@ -1,0 +1,14 @@
+C:\Users\San4o\source\repos\deltaproject\deltaproject\bin\Debug\net8.0\deltaproject.exe
+C:\Users\San4o\source\repos\deltaproject\deltaproject\bin\Debug\net8.0\deltaproject.deps.json
+C:\Users\San4o\source\repos\deltaproject\deltaproject\bin\Debug\net8.0\deltaproject.runtimeconfig.json
+C:\Users\San4o\source\repos\deltaproject\deltaproject\bin\Debug\net8.0\deltaproject.dll
+C:\Users\San4o\source\repos\deltaproject\deltaproject\bin\Debug\net8.0\deltaproject.pdb
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.AssemblyInfoInputs.cache
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.AssemblyInfo.cs
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.csproj.CoreCompileInputs.cache
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.dll
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\refint\deltaproject.dll
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.pdb
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\deltaproject.genruntimeconfig.cache
+C:\Users\San4o\source\repos\deltaproject\deltaproject\obj\Debug\net8.0\ref\deltaproject.dll
